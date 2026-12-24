@@ -1,6 +1,6 @@
 interface:
   display_name: "物理实验A1报告"
-  short_description: "依据2026秋课程资料撰写实验报告，核对不确定度、有效数字与原始记录"
-  default_prompt: "请使用 $physics-a1-report 按课程要求撰写本次实验报告，未提供的数据留空。"
+  short_description: "依据本次讲义与原始数据制作、核查物理实验报告，含七项 A1 案例"
+  default_prompt: "请使用 $physics-a1-report 根据我提供的讲义、教师要求和原始记录整理本次实验的可编辑 Word 报告。"
 policy:
   allow_implicit_invocation: true
