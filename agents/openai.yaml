@@ -1,0 +1,6 @@
+interface:
+  display_name: "物理实验A1报告"
+  short_description: "依据2026秋课程资料撰写实验报告，核对不确定度、有效数字与原始记录"
+  default_prompt: "请使用 $physics-a1-report 按课程要求撰写本次实验报告，未提供的数据留空。"
+policy:
+  allow_implicit_invocation: true
