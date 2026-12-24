@@ -12,6 +12,18 @@
 
 ## 使用方法
 
+### 让 Agent 帮你配置这个 Skill
+
+把下面这段话发给 Codex：
+
+```text
+请帮我从 https://github.com/Happigy/thu-physics-experimentA1-report-codex-skill 安装 physics-a1-report 技能。
+先确认当前 Codex 环境使用的技能目录，再把 SKILL.md、references/ 和 agents/ 一起安装到名为 physics-a1-report 的目录。
+如果已安装，请先检查现有版本和本地修改。完成后告诉我安装位置、如何用 $physics-a1-report 调用，以及是否需要开启新会话。
+```
+
+### 手动配置与使用
+
 1. 将本仓库作为名为 `physics-a1-report` 的技能目录放入 Codex 配置的技能路径。
 2. 在工作区提供本次实验的讲义、教师要求和测量记录。课程资料、实测数据、学生报告与签字照片由使用者自行提供。
 3. 在 Codex 中调用 `$physics-a1-report`。比如“根据这份单摆实验讲义和我的数据，整理一份可编辑的 Word 报告，按本次要求作图和计算不确定度，缺少的数据留空。”
